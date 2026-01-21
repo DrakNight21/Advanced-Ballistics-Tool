@@ -1,0 +1,24 @@
+/* --- SCREEN MODE (Normal) --- */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-color, #282c34);
+  color: white;
+}
+
+/* --- PRINT MODE (Reset) --- */
+@media print {
+  .App {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+}
